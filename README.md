@@ -66,23 +66,14 @@ The system supports **menu-driven configuration**, **interrupt-based control**, 
 * Flash Magic
 
 ---
+## kit image
 
-## Project Structure
+<p align="center">
+  <img src="kit_photo.jpeg" alt="Block Diagram" width="850">
+</p>
 
-```text
-USER-CONFIGURABLE-MEDICINE-REMAINDER-SYSTEM/
-│
-├── src/
-├── drivers/
-├── config/
-├── docs/
-├── tests/
-├── images/
-│   └── block_diagram.png
-│
-├── README.md
-└── Makefile
-```
+---
+
 
 ---
 
