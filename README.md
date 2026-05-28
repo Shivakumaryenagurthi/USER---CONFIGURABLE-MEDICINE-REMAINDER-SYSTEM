@@ -7,7 +7,7 @@ Embedded C project using the **LPC2148 ARM7 Microcontroller** to implement a **r
 ## Block Diagram
 
 <p align="center">
-  <img src="images/block_diagram.png" alt="Block Diagram" width="800">
+  <img src="block_diagram.png" alt="Block Diagram" width="850">
 </p>
 
 ---
